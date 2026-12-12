@@ -28,7 +28,7 @@ export function Navbar({ lang, onToggleLanguage }: NavbarProps) {
     { href: '#services', label: copy.nav.services },
     { href: '#universities', label: copy.nav.universities },
     { href: '#portfolio', label: copy.nav.portfolio },
-    { href: '#ai-studio', label: copy.nav.aiStudio },
+    { href: '#ai-videos', label: copy.nav.aiStudio },
     { href: '#order', label: copy.nav.order },
   ];
 

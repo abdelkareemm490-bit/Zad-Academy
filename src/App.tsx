@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AiCinemaSection } from './components/AiCinemaSection';
 import { FooterSection } from './components/FooterSection';
-import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
 import { OrderBuilderSection } from './components/OrderBuilderSection';
 import { PortfolioSection } from './components/PortfolioSection';
@@ -55,11 +54,10 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0D1321] text-[#0D1321]">
+    <div id="top" className="min-h-screen bg-[#0D1321] text-[#0D1321]">
       <Navbar lang={lang} onToggleLanguage={handleToggleLanguage} />
 
       <main>
-        <HeroSection lang={lang} />
         <ServicesSection
           lang={lang}
           onSelectService={handleSelectServiceAndScroll}

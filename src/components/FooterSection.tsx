@@ -58,7 +58,7 @@ export function FooterSection({ lang, onToggleLanguage }: FooterSectionProps) {
                   </a>
                 </li>
                 <li>
-                  <a href="#ai-studio" className="transition-colors hover:text-[#FFB800]">
+                  <a href="#ai-videos" className="transition-colors hover:text-[#FFB800]">
                     {copy.nav.aiStudio}
                   </a>
                 </li>

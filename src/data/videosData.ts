@@ -22,9 +22,9 @@ export const VIDEO_ITEMS: VideoItem[] = [
     id: 'ai-campus-vision',
     sourceType: 'mp4',
     src: '/videos/zad-innovation-hub.mp4',
-    poster: '/src/assets/images/cinema_ai_campus_1797091274206.jpg',
-    duration: '01:24',
-    resolution: '4K · 16:9',
+    poster: '/videos/poster-innovation-hub.jpg',
+    duration: '00:10',
+    resolution: 'HD · 16:9',
     category: {
       ar: 'فيلم معماري بالذكاء الاصطناعي',
       en: 'AI Architectural Film',
@@ -44,11 +44,11 @@ export const VIDEO_ITEMS: VideoItem[] = [
   },
   {
     id: 'ai-robotics-reel',
-    sourceType: 'youtube',
-    src: 'https://www.youtube.com/watch?v=aqz-KE-bpKQ',
-    poster: '/src/assets/images/cinema_ai_robotics_1797091274804.jpg',
-    duration: '01:08',
-    resolution: '4K · 16:9',
+    sourceType: 'mp4',
+    src: '/videos/zad-robotics-lab.mp4',
+    poster: '/videos/poster-robotics-lab.jpg',
+    duration: '00:10',
+    resolution: 'HD · 16:9',
     category: {
       ar: 'عرض هندسي وتقني بالـ AI',
       en: 'AI Engineering Showcase',
@@ -58,8 +58,8 @@ export const VIDEO_ITEMS: VideoItem[] = [
       en: 'Mini-Documentary: Autonomous Precision Robotics Lab',
     },
     description: {
-      ar: 'فيديو تعريفي لمشروع هندسة ميكاترونكس يبرز آلية عمل الذراع الروبوتية بدقة سينمائية وسرد بصري احترافي قابل للنشر عبر YouTube.',
-      en: 'Technical capstone film illustrating precision mechatronics actuators with documentary-grade lighting and seamless YouTube embed playback.',
+      ar: 'فيديو تعريفي مباشر لمشروع هندسة ميكاترونكس يبرز آلية عمل الذراع الروبوتية بدقة سينمائية وسرد بصري احترافي جاهز للعرض.',
+      en: 'Direct technical capstone reel illustrating precision mechatronics actuators with documentary-grade lighting and smooth motion.',
     },
     alt: {
       ar: 'لقطة فيديو من مختبر روبوتات وهندسة ميكانيكية دقيقة',
@@ -68,11 +68,11 @@ export const VIDEO_ITEMS: VideoItem[] = [
   },
   {
     id: 'ai-cfd-explainer',
-    sourceType: 'gdrive',
-    src: 'https://drive.google.com/file/d/1ZadAcademyDemoPreview/view?usp=sharing',
-    poster: '/src/assets/images/portfolio_engineering_cfd_1797091271452.jpg',
-    duration: '00:56',
-    resolution: '4K · 16:9',
+    sourceType: 'mp4',
+    src: '/videos/zad-cfd-turbine.mp4',
+    poster: '/videos/poster-cfd-turbine.jpg',
+    duration: '00:10',
+    resolution: 'HD · 16:9',
     category: {
       ar: 'موشن ومحاكاة علمية',
       en: 'Scientific Motion & CFD',
@@ -82,8 +82,8 @@ export const VIDEO_ITEMS: VideoItem[] = [
       en: 'Visual Explainer: Aerodynamic & Thermal Turbine Flow',
     },
     description: {
-      ar: 'تحويل نتائج محاكاة ANSYS CFD إلى مقطع بصري واضح يدعم شرائح مناقشة الماجستير ويبسط المفاهيم الهندسية المعقدة.',
-      en: 'Translating dense ANSYS CFD outputs into an immediately understandable visual explainer embedded cleanly from Google Drive.',
+      ar: 'تحويل نتائج محاكاة ANSYS CFD إلى مقطع فيديو مباشر واضح يدعم شرائح مناقشة الماجستير ويبسط المفاهيم الهندسية المعقدة.',
+      en: 'Translating dense ANSYS CFD simulation outputs into a direct visual motion reel built for Master’s defense presentations.',
     },
     alt: {
       ar: 'مشهد محاكاة تدفق هوائي وحراري لمروحة توربينية',
