@@ -1,0 +1,8 @@
+{
+  "name": "Zad Academy for Student Services",
+  "description": "أكاديمية زاد للخدمات الطلابية — بحوث جامعية ودراسات عليا، مشاريع هندسية (SolidWorks, ANSYS, AutoCAD)، مواقع طلابية، تصميم بروشورات وعروض احترافية، وإنتاج فيديوهات سينمائية بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

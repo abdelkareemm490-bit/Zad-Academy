@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-navy: #0D1321;
+  --color-ink-surface: #141C2F;
+  --color-royal-cobalt: #1B36F4;
+  --color-cobalt-bright: #3B55FF;
+  --color-electric-amber: #FFB800;
+  --color-amber-hover: #E5A600;
+  --color-slate-surface: #F6F8FC;
+  --font-arabic: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-latin: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-arabic);
+    scroll-behavior: smooth;
+  }
+
+  html[dir="ltr"] {
+    font-family: var(--font-latin);
+  }
+
+  html[dir="rtl"] {
+    font-family: var(--font-arabic);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    outline-color: #FFB800;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FFB800;
+    outline-offset: 2px;
+  }
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.glow-cobalt {
+  background: radial-gradient(
+    circle,
+    rgba(27, 54, 244, 0.28) 0%,
+    rgba(27, 54, 244, 0.08) 45%,
+    transparent 72%
+  );
+}
+
+.glow-amber {
+  background: radial-gradient(
+    circle,
+    rgba(255, 184, 0, 0.14) 0%,
+    rgba(255, 184, 0, 0.04) 45%,
+    transparent 72%
+  );
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes whatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.animate-ambient-float {
+  animation: subtleFloat 9s ease-in-out infinite;
+}
+
+.animate-wa-pulse {
+  animation: whatsappPulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-ambient-float,
+  .animate-wa-pulse {
+    animation: none !important;
+  }
+}
